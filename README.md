@@ -4,12 +4,12 @@ Textprüfung Lokal checks writing on your computer and creates PDF proofing repo
 
 ## Download and setup
 
-Get the installers, full source archive and SHA-256 checksums from [GitHub Releases](https://github.com/Woizz/textpruefung-lokal/releases).
+Download the installer for your system below. See [GitHub Releases](https://github.com/Woizz/textpruefung-lokal/releases) for checksums and release notes.
 
 | System | Download | Open the app |
 | --- | --- | --- |
-| Windows x64 | `Textpruefung-Lokal-1.1.0-Windows-x64-Setup.exe` | Run the installer, then open **Textprüfung Lokal** from the Start menu. The app uses .NET Framework 4.8 and Microsoft Edge WebView2. |
-| macOS 12 or newer on Apple silicon | `Textpruefung-Lokal-1.1.0-macOS-arm64.zip` | Extract the ZIP and open **Textprüfung Lokal.app**. |
+| Windows x64 | [Download Windows setup (.exe)](https://github.com/Woizz/textpruefung-lokal/releases/download/v1.1.0/Textpruefung-Lokal-1.1.0-Windows-x64-Setup.exe) | Run the installer, then open **Textprüfung Lokal** from the Start menu. The app uses .NET Framework 4.8 and Microsoft Edge WebView2. |
+| macOS 12 or newer on Apple silicon | [Download macOS app (.zip)](https://github.com/Woizz/textpruefung-lokal/releases/download/v1.1.0/Textpruefung-Lokal-1.1.0-macOS-arm64.zip) | Extract the ZIP and open **Textprüfung Lokal.app**. |
 
 The app interface is in German. On the first launch, select **Jetzt einrichten** (Set up now). You need an internet connection and about 2 GB of free disk space. The app downloads Java 21 and the free LanguageTool engine from their providers. You can then check texts offline.
 
@@ -25,7 +25,7 @@ Text and results stay in the app during the session. Exported reports are saved 
 
 ## Source and licences
 
-Download `Textpruefung-Lokal-1.1.0-Source.zip` from the release for the complete Windows and macOS sources.
+[Download the full source archive](https://github.com/Woizz/textpruefung-lokal/releases/download/v1.1.0/Textpruefung-Lokal-1.1.0-Source.zip) for the complete Windows and macOS sources.
 
 [Build instructions](BUILD.md) · [MIT licence](LICENSE) · [Third-party licences and sources](Drittanbieter.md)
 
