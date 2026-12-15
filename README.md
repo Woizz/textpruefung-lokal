@@ -1,30 +1,32 @@
 # Textprüfung Lokal
 
-Textprüfung Lokal prüft Texte auf dem eigenen Rechner und erstellt Korrekturberichte mit farbigen Fundstellen. Die App nutzt die freie LanguageTool-Engine. Ein LanguageTool-Konto ist für die lokale Prüfung nicht erforderlich.
+Textprüfung Lokal checks writing on your computer and creates PDF proofing reports with colour-coded findings. It uses the free LanguageTool engine and works without a LanguageTool account.
 
-## Download und Einrichtung
+## Download and setup
 
-Die Installationsdateien und die SHA-256-Prüfsummen findest du unter [Releases](../../releases).
+Get the installers, full source archive and SHA-256 checksums from [GitHub Releases](https://github.com/Woizz/textpruefung-lokal/releases).
 
-| System | Download | Start |
+| System | Download | Open the app |
 | --- | --- | --- |
-| Windows x64 | `Textpruefung-Lokal-1.1.0-Windows-x64-Setup.exe` | Setup ausführen und **Textprüfung Lokal** im Startmenü öffnen. Die App verwendet .NET Framework 4.8 und Microsoft Edge WebView2. |
-| macOS 12 oder neuer, Apple-Chip | `Textpruefung-Lokal-1.1.0-macOS-arm64-Lokaltest.zip` | ZIP entpacken und **Textprüfung Lokal.app** öffnen. |
+| Windows x64 | `Textpruefung-Lokal-1.1.0-Windows-x64-Setup.exe` | Run the installer, then open **Textprüfung Lokal** from the Start menu. The app uses .NET Framework 4.8 and Microsoft Edge WebView2. |
+| macOS 12 or newer on Apple silicon | `Textpruefung-Lokal-1.1.0-macOS-arm64.zip` | Extract the ZIP and open **Textprüfung Lokal.app**. |
 
-Klicke beim ersten Start auf **Jetzt einrichten**. Dafür brauchst du eine Internetverbindung und ungefähr 2 GB freien Speicher. Die App lädt Java 21 und die freie LanguageTool-Engine direkt von ihren Anbietern. Danach ist die Sprachprüfung offline nutzbar.
+The app interface is in German. On the first launch, select **Jetzt einrichten** (Set up now). You need an internet connection and about 2 GB of free disk space. The app downloads Java 21 and the free LanguageTool engine from their providers. You can then check texts offline.
 
-Version 1.1.0 ist eine Vorabversion. Die Windows-EXE ist unsigniert. Die macOS-App ist Ad-hoc-signiert und ohne Apple-Notarisierung. macOS kann das Öffnen eines Downloads verhindern. [Informationen von Apple zu Gatekeeper](https://support.apple.com/de-ch/102445)
+Version 1.1.0 is a pre-release. The Windows installer is unsigned. The macOS app is ad-hoc signed and has no Apple notarisation. macOS may prevent the downloaded app from opening. [Apple guidance on Gatekeeper](https://support.apple.com/en-us/102445)
 
-## Texte prüfen
+## Check your writing
 
-- Texte eingeben oder PDF, DOCX, ODT, TXT und Markdown importieren. Gescannte PDF-Seiten benötigen bereits eine Textschicht.
-- Deutsch (Schweiz, Deutschland, Österreich), Französisch (Schweiz, Frankreich), Italienisch oder Englisch (Grossbritannien, USA) je Text wählen.
-- Einen Text oder mehrere Texte nacheinander prüfen. Hinweise lassen sich für den Bericht einzeln auswählen. Einzelfälle und Sammlungen können als PDF gespeichert werden.
+- Enter text directly or import PDF, DOCX, ODT, TXT and Markdown files. PDFs need a text layer.
+- Choose German (Switzerland, Germany or Austria), French (Switzerland or France), Italian or English (UK or US) for each text.
+- Check one text or process several in a batch. Select which findings to include and export individual or combined PDF reports.
 
-Texte und Prüfergebnisse bleiben während der Sitzung im App-Fenster. Gespeicherte PDF-Berichte liegen am gewählten Speicherort. Wenn du einen Fehler meldest, verwende bitte einen fiktiven Beispieltext.
+Text and results stay in the app during the session. Exported reports are saved at the location you choose. Please use a fictional sample when reporting a bug.
 
-## Quellcode und Lizenzen
+## Source and licences
 
-[Bauanleitung](BUILD.md) · [MIT-Lizenz des eigenen Codes](LICENSE) · [Lizenzen und Quellen der Drittkomponenten](Drittanbieter.md)
+Download `Textpruefung-Lokal-1.1.0-Source.zip` from the release for the complete Windows and macOS sources.
 
-Textprüfung Lokal ist ein unabhängiges Projekt, das die freie LanguageTool-Engine verwendet.
+[Build instructions](BUILD.md) · [MIT licence](LICENSE) · [Third-party licences and sources](Drittanbieter.md)
+
+Textprüfung Lokal is an independent project that uses the free LanguageTool engine.
