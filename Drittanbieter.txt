@@ -1,10 +1,10 @@
-Textprüfung Lokal verwendet die freie LanguageTool-Engine (LGPL). Die App lädt das Originalarchiv direkt vom Anbieter.
+Textpruefung Lokal downloads the free LanguageTool engine (LGPL) directly from its provider.
 LanguageTool: https://dev.languagetool.org/http-server
 Java: https://aws.amazon.com/corretto/faqs/
-Die Lizenztexte bleiben in den installierten Komponenten erhalten.
+Licence files are retained in the installed components.
 
-Enthaltene Komponenten: PDF.js 5.6.205 (Apache 2.0) und JSZip 3.10.1 (MIT-Option).
-PDF.js-Module wurden für die lokale Einbettung angepasst. Im Paket bleiben die Lizenztexte der Fonts und CMaps erhalten.
+Bundled components include PDF.js 5.6.205 (Apache 2.0) and JSZip 3.10.1 (MIT option).
+PDF.js modules were adapted for local embedding. Font and CMap licence files are included.
 
 LICENSE-jszip
 JSZip is dual licensed. At your choice you may use it under the MIT license *or* the GPLv3
@@ -1355,4 +1355,3 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
 DEALINGS IN THE FONT SOFTWARE.
-
